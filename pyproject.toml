@@ -1,0 +1,7 @@
+[project]
+name = "ssh-manager"
+version = "0.1.0"
+description = "Simple SSH connection manager with GUI"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
